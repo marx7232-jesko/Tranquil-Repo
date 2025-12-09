@@ -1,7 +1,6 @@
 import requests
 
 # -----------------------
-# Replace with your API key
 API_KEY = "21a9bd9a548144ed9bc81227250912"
 BASE_URL = "http://api.weatherapi.com/v1/forecast.json"
 # -----------------------
